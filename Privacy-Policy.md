@@ -2,9 +2,8 @@
 
 We offer the best privacy policy out there.
 
-What you do with [AsanaNG](https://chrome.google.com/webstore/detail/asanang-unofficial-asana/mcfgjehdbegcfjeecdgdpjlmfbeamgdd) is between you and [Asana](https://asana.com/), we are not looking.
-
-We don't store your data, period. We physically can't. We don't even have a database to store it.
+1. What you do with [AsanaNG](https://chrome.google.com/webstore/detail/asanang-unofficial-asana/mcfgjehdbegcfjeecdgdpjlmfbeamgdd) is between you and [Asana](https://asana.com/), we are not looking.
+1. We don't store your data, period. We physically can't. We don't even have a database to store it.
 
 
 So even if [Trump](https://twitter.com/realDonaldTrump) asked us nicely to see your data, we don't have anything to show him.
