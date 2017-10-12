@@ -7,10 +7,4 @@ It is important to acknowledge the generous contribution of community.
 [Shun Sakurai]( https://github.com/ShunSakurai)
 
 ### Ideas/Suggestions:
-Gaute B. Iversen
-
-M Bains
-
-James Carl
-
-and many others
+Gaute B. Iversen, M Bains, James Carl, and many others
