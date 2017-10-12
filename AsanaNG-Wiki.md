@@ -1,5 +1,7 @@
 Welcome to the AsanaNG wiki!
 
+Press Alt+A to get started with AsanaNG.
+
 ## User Guide
 1. [Create Task](Create-Task)
 1. [Manage Task](Manage-Task)
